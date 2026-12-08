@@ -52,7 +52,7 @@
 }
 </script>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap');
 
   :root{
     --terracotta:#c0532c; --terracotta-d:#a8461f;
@@ -314,6 +314,75 @@
   .pempty .btn-pri{ margin-top:20px; }
   @media (max-width:1000px){ .pcat-grid{ grid-template-columns:repeat(2,1fr); } .plist{ grid-template-columns:repeat(2,1fr); } }
   @media (max-width:600px){ .pcat-grid, .plist{ grid-template-columns:1fr; } }
+
+  /* ================= PREMIUM LAYER ================= */
+  :root{ --gold:#c9a96e; --gold-soft:rgba(201,169,110,.22); --card:linear-gradient(165deg,#1b1b1f 0%,#121215 100%); }
+  *{ font-family:'Manrope','Inter',sans-serif; }
+  .pf{ font-family:'Playfair Display',serif; }
+  body{ font-weight:400; line-height:1.7; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+
+  /* section headers */
+  .sec{ padding:120px 0; }
+  .sec + .sec, section.sec{ border-top:1px solid rgba(201,169,110,.10); }
+  .sec-tag{ display:inline-flex; align-items:center; gap:14px; font-size:13px; font-weight:600; letter-spacing:.08em; text-transform:none; }
+  .sec-tag::before{ content:""; width:38px; height:1px; background:currentColor; opacity:.7; }
+  .sec-title{ font-family:'Playfair Display',serif; font-weight:400; font-size:clamp(2.2rem,4.8vw,3.5rem); line-height:1.1; letter-spacing:-.015em; margin-top:18px; }
+  .sec-sub{ font-size:17px; font-weight:300; line-height:1.85; color:rgba(255,255,255,.72); max-width:600px; margin-top:20px; }
+  .h-eyebrow{ letter-spacing:.2em; font-weight:600; }
+  .h-bl p, .h-br p{ font-weight:300; font-size:14.5px; line-height:1.75; }
+
+  /* cards */
+  .pkg, .why-card, .scope-card, .lz-step, .pcat, .pcard, .c-card, .form, .wbadge{
+    background:var(--card); border:1px solid var(--gold-soft); border-radius:20px;
+    box-shadow:0 1px 0 rgba(255,255,255,.04) inset, 0 24px 50px -34px rgba(0,0,0,.9); }
+  .pkg.pop{ background:linear-gradient(165deg,#241c16 0%,#141416 100%); border-color:rgba(201,169,110,.55); }
+  .pkg:hover, .pcat:hover, .pcat.on, .c-card:hover, .why-card:hover, .lz-step:hover{
+    border-color:rgba(201,169,110,.6); box-shadow:0 1px 0 rgba(255,255,255,.06) inset, 0 34px 70px -34px rgba(201,169,110,.28); }
+  .why-card, .lz-step{ transition:border-color .35s, box-shadow .35s, transform .35s; }
+  .why-card:hover, .lz-step:hover{ transform:translateY(-4px); }
+  .pkg .badge{ background:linear-gradient(135deg,#d9bb82,#b8935a); color:#1a130b; letter-spacing:.1em; }
+  .pkg h3{ color:var(--gold); letter-spacing:.2em; }
+  .pkg .rate b{ font-family:'Playfair Display',serif; font-weight:500; font-size:46px; letter-spacing:-.01em; }
+  .pkg .ptag, .why-card p, .lz-step p, .pcat span, .pcard .pmeta, .pempty p{ font-weight:300; font-size:14.5px; line-height:1.8; color:rgba(255,255,255,.72); }
+  .pkg li{ font-weight:400; font-size:14px; line-height:1.55; color:rgba(255,255,255,.86); }
+  .pkg li svg{ color:var(--gold); }
+  .scope-card svg{ color:var(--gold); }
+  .scope-card b{ font-weight:600; }
+  .why-card h4, .lz-step h4, .pcat b, .pcard h4, .pempty h4{ font-family:'Playfair Display',serif; font-weight:500; font-size:21px; letter-spacing:-.005em; line-height:1.25; }
+  .why-card .n, .lz-step .n{ font-family:'Playfair Display',serif; font-style:italic; font-weight:400; font-size:26px; letter-spacing:0; color:var(--gold); }
+  .pcat .k{ color:var(--gold); letter-spacing:.14em; }
+  .wbadge b{ font-family:'Playfair Display',serif; font-weight:500; color:var(--gold); }
+  .pcard .pprice{ font-family:'Playfair Display',serif; font-weight:500; font-size:24px; color:var(--gold); }
+  .pcard .ptags i{ color:var(--gold); border-color:rgba(201,169,110,.5); }
+  .c-ico{ background:rgba(201,169,110,.12); color:var(--gold); }
+  .c-card .val{ font-weight:500; }
+
+  /* buttons */
+  .btn-pri{ background:linear-gradient(135deg,#d0623a 0%,#b24a23 100%); font-weight:600; letter-spacing:.02em; padding:14px 32px;
+    box-shadow:0 1px 0 rgba(255,255,255,.25) inset, 0 16px 34px -14px rgba(192,83,44,.75); }
+  .btn-pri:hover{ background:linear-gradient(135deg,#dc6c43 0%,#bb4f27 100%); }
+  .chip{ border-color:var(--gold-soft); }
+  .chip.on{ background:var(--gold); border-color:var(--gold); color:#1a130b; }
+
+  /* backdrops */
+  #packages{ background:radial-gradient(ellipse 70% 40% at 50% 0%, rgba(201,169,110,.08), transparent 70%), linear-gradient(180deg,#0d0d0d,#111113); }
+  #why, #properties{ background:radial-gradient(ellipse 60% 40% at 85% 0%, rgba(192,83,44,.08), transparent 70%), #0f0f11 !important; }
+  #liaison, #scope{ background:radial-gradient(ellipse 60% 40% at 10% 0%, rgba(201,169,110,.06), transparent 70%), #0b0b0c; }
+  #contact{ background:radial-gradient(ellipse 70% 50% at 50% 100%, rgba(192,83,44,.10), transparent 70%), #090909; }
+
+  /* forms + footer */
+  .form label{ color:rgba(255,255,255,.6); letter-spacing:.04em; font-weight:500; text-transform:none; font-size:13px; }
+  .form input, .form textarea{ border-radius:12px; border-color:rgba(201,169,110,.2); font-weight:400; }
+  .form input:focus, .form textarea:focus{ border-color:var(--gold); }
+  footer{ border-top:1px solid rgba(201,169,110,.18); }
+  .f-brand .big{ font-family:'Playfair Display',serif; font-weight:600; letter-spacing:.02em; }
+  .f-col h5{ color:var(--gold); letter-spacing:.16em; font-weight:600; }
+  .f-col a, .f-col p{ font-weight:400; }
+
+  /* interiors page (sand theme keeps its own palette) */
+  .wleft p{ font-weight:400; font-size:16px; line-height:1.85; }
+  .wgallery .sec-sub, .wnote .sec-sub{ font-weight:400; }
+  @media (max-width:640px){ .sec{ padding:84px 0; } }
 </style>
 </head>
 <body data-brand="build">
@@ -372,14 +441,14 @@
         </h1>
       </div>
       <div class="h-bl anim fade" style="animation-delay:.7s">
-        <p>Turnkey home construction — plot to handover, design to keys. NRIs welcome.</p>
+        <p>Turnkey home construction, plot to handover, design to keys. NRIs welcome.</p>
         <div class="h-contact">
           <a href="tel:+919035702555"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 90357 02555</a>
           <a href="mailto:brixconstruction.blr@gmail.com"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>brixconstruction.blr@gmail.com</a>
         </div>
       </div>
       <div class="h-br anim fade" style="animation-delay:.85s">
-        <p>Three transparent per-sq-ft packages — fixed scope, grade-specified materials, one team from foundation to final keys.</p>
+        <p>Three transparent per-sq-ft packages: fixed scope, grade-specified materials, one team from foundation to final keys.</p>
         <button class="btn-pri" onclick="document.getElementById('packages').scrollIntoView()">View Packages</button>
       </div>
     </header>
@@ -390,7 +459,7 @@
         <div class="io">
           <span class="sec-tag">Build Packages</span>
           <h2 class="sec-title">Three ways to build your home</h2>
-          <p class="sec-sub">Every package is a complete turn-key rate covering design, civil, MEP, finishes and government liaison. Pick a specification level — the scope below is exactly what you get.</p>
+          <p class="sec-sub">Every package is a complete turn-key rate covering design, civil, MEP, finishes and government liaison. Pick a specification level. The scope below is exactly what you get.</p>
         </div>
         <div class="pkg-grid" id="pkgGrid"></div>
         <p class="pkg-note">Rates are per sq.ft. on built-up area. Material specs are generalized and may vary with the floor plan. Structural extras, compound wall, lift and statutory fees are billed separately as noted in each scope.</p>
@@ -418,7 +487,7 @@
         </div>
         <div class="why-grid io">
           <div class="why-card"><div class="n">01</div><h4>Transparent rates</h4><p>One per-sq-ft price covering 11 scope areas, with brand- and grade-specified materials listed up front. You know what you pay for and what you get.</p></div>
-          <div class="why-card"><div class="n">02</div><h4>Turnkey, plot to keys</h4><p>Design, structural engineering, civil, MEP, finishes, fixtures and government liaison — handled by a single accountable team.</p></div>
+          <div class="why-card"><div class="n">02</div><h4>Turnkey, plot to keys</h4><p>Design, structural engineering, civil, MEP, finishes, fixtures and government liaison, handled by a single accountable team.</p></div>
           <div class="why-card"><div class="n">03</div><h4>NRIs welcome</h4><p>Remote-friendly updates, detailed drawings and a documented scope so you can build in Mangaluru or Udupi from anywhere with confidence.</p></div>
         </div>
         <div class="warranty io">
@@ -478,7 +547,7 @@
           <div class="weyebrow">Bespoke Interior Design</div>
           <h1 class="pf"><span class="l">Spaces that feel</span><span class="l"><em>like home.</em></span></h1>
           <div class="wrule"></div>
-          <p>From concept to the last cushion — interiors designed to be lived in, by the same group that builds the walls around them.</p>
+          <p>From concept to the last cushion, interiors designed to be lived in, by the same group that builds the walls around them.</p>
           <button class="wbtn" onclick="goContact()">Book a Consultation</button>
         </div>
         <div class="wright">
@@ -490,7 +559,7 @@
       <div class="wrap io">
         <span class="sec-tag">Selected Work</span>
         <h2 class="sec-title pf" style="color:var(--espresso)">Interiors we've delivered</h2>
-        <p class="sec-sub">Modular kitchens, wardrobes, TV units, bedrooms and dining — designed and executed end to end. Tap any photo to view it larger.</p>
+        <p class="sec-sub">Modular kitchens, wardrobes, TV units, bedrooms and dining, designed and executed end to end. Tap any photo to view it larger.</p>
         <div class="gal" id="wcGallery"></div>
       </div>
     </section>
@@ -516,7 +585,7 @@
           <label>Phone</label><input id="fPhone" placeholder="Your phone number" />
           <label>About your project</label><textarea id="fMsg" placeholder="Plot size, location, package or property you're considering…"></textarea>
           <button class="btn-pri" onclick="sendWhatsApp()">Send enquiry on WhatsApp</button>
-          <div class="alt">or call us directly — we reply fast.</div>
+          <div class="alt">or call us directly. We reply fast.</div>
         </div>
       </div>
     </div>
@@ -569,7 +638,7 @@
 var PACKAGES = [
   {
     name:"Standard", rate:"₹2,000", pop:false,
-    tag:"A complete turn-key package — Design, Civil, MEP, Finishes & Liaison.",
+    tag:"A complete turn-key package: Design, Civil, MEP, Finishes & Liaison.",
     highlights:[
       "500 TMT steel (Bhuwalka / Kamadhenu), M20 RMC concrete",
       "Grade 43/53 cement (Penna / Dalmia), 10 ft floor height",
@@ -592,7 +661,7 @@ var PACKAGES = [
   },
   {
     name:"Premium", rate:"₹2,200", pop:true,
-    tag:"An elevated turn-key package — premium specs across every scope area.",
+    tag:"An elevated turn-key package with premium specs across every scope area.",
     highlights:[
       "500 TMT (Bhuwalka/Kamadhenu/Meenakshi), M25 RMC concrete",
       "Grade 53 cement (ACC/Penna/Dalmia), 10'6\" floor height",
@@ -615,7 +684,7 @@ var PACKAGES = [
   },
   {
     name:"Luxury", rate:"₹2,500", pop:false,
-    tag:"Our flagship — bespoke design, no-compromise materials, full-stack delivery.",
+    tag:"Our flagship: bespoke design, no-compromise materials, full-stack delivery.",
     highlights:[
       "JSW / SAIL / Vizag steel, M25 RMC, RCC 8,000 L sump",
       "APCO / Sonika machine-cut blocks · courtyards & skylights",
