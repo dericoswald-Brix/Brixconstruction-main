@@ -405,6 +405,17 @@
   .reno-tile p{ font-size:13.5px; font-weight:300; color:rgba(255,255,255,.7); line-height:1.7; margin-top:8px; }
   @media (max-width:980px){ .reno-grid{ grid-template-columns:1fr; gap:44px; } }
   @media (max-width:520px){ .reno-tiles{ grid-template-columns:1fr; } }
+
+  /* ---------------- NAV FIX: no overlap on laptops ---------------- */
+  nav{ padding:16px 28px; gap:18px; }
+  @media (min-width:861px){ .switch{ position:static; transform:none; flex-shrink:0; } }
+  .navright{ margin-left:auto; flex-shrink:1; min-width:0; }
+  .navlinks a, .navlink-blog{ white-space:nowrap; }
+  .brandmark{ flex-shrink:0; }
+  @media (max-width:1320px){ .navlink-blog{ display:none; } .navlinks{ gap:15px; } .navlinks a{ font-size:13px; } .navright{ gap:12px; } .cta{ padding:9px 18px; font-size:13px; } }
+  @media (max-width:1180px){ .navlinks, .navright .cta, .navlink-blog{ display:none !important; } .hamburger{ display:block; } .navright{ display:none; } nav{ justify-content:space-between; } }
+  .menu a{ font-size:24px; padding:8px; }
+  @media (max-height:700px){ .menu a{ font-size:20px; padding:5px; } }
 </style>
 </head>
 <body data-brand="build">
